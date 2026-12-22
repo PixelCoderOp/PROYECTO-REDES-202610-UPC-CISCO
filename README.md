@@ -64,7 +64,3 @@ Estructura del Repositorio
 
 • TF-A1ASI0640-2610-G5.pka: Archivo de simulación completo en Cisco Packet Tracer (topología WAN + 5 sedes LAN).
 • TF-A1ASI0640-2610-G5.xlsx: Hoja de cálculo con el esquema de direccionamiento FLSM y VLSM detallado por sede y VLAN.
-
-Vista Previa de la Topología
-
-(Pega aquí con Ctrl + V tu captura de la topología WAN y de la sede Puno/Lima)
