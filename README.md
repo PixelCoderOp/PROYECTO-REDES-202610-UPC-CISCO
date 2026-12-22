@@ -60,6 +60,9 @@ Arquitectura y Tecnologías Implementadas
 • Selección de equipamiento empresarial Cisco Catalyst (9500, 9300L, 9200L, 9130AXi), routers ISR 4451-X y firewalls Firepower 2130.
 • Evaluación comparativa de proveedores nube (AWS, Azure, GCP, OCI) seleccionando Oracle Cloud Infrastructure (OCI) para respaldos centralizados por eficiencia de costos de transferencia (egress).
 
+<img width="1199" height="520" alt="image" src="https://github.com/user-attachments/assets/febc1dde-f5c0-4f0e-ba81-4423534b9b90" />
+
+
 Estructura del Repositorio
 
 • TF-A1ASI0640-2610-G5.pka: Archivo de simulación completo en Cisco Packet Tracer (topología WAN + 5 sedes LAN).
